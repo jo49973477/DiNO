@@ -1,0 +1,7 @@
+student_temp: 0.1
+teacher_temp: 0.04
+center_momentum: 0.9
+momentum_schedule: 0.996
+lr: 5e-4
+batch_size: 64
+epochs: 100

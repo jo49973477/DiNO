@@ -1,0 +1,5 @@
+num_classes: 10
+in_dim: 192  
+out_dim: 65536
+hidden_dim: 2048
+bottleneck_dim: 256

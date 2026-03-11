@@ -1,0 +1,4 @@
+defaults:
+  - trainer: default
+  - model: dino
+  - _self_
